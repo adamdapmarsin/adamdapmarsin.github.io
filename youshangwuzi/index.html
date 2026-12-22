@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优尚舞姿官网入口_优尚舞姿舞蹈培训课程_优尚舞姿分校报名</title>
+<meta name="description" content="优尚舞姿官网入口提供优尚舞姿舞蹈培训课程、分校报名、师资介绍与学员舞姿展示，含街舞、爵士、中国舞、芭蕾与成人零基础班。">
+<meta name="keywords" content="优尚舞姿官网入口,优尚舞姿舞蹈培训,优尚舞姿分校,优尚舞姿课程报名">
+<link rel="canonical" href="https://www.youshangwuzi.com/">
+<meta property="og:title" content="优尚舞姿官网入口_优尚舞姿舞蹈培训课程_优尚舞姿分校报名">
+<meta property="og:description" content="优尚舞姿官网入口汇集课程体系、分校信息与报名通道，帮助学员快速找到适合的舞种与班型。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "优尚舞姿",
+  "url": "https://www.youshangwuzi.com/",
+  "logo": "https://www.youshangwuzi.com/logo.png",
+  "description": "优尚舞姿是一家专注于舞蹈培训与舞姿形体训练的连锁品牌，提供街舞、爵士、中国舞、芭蕾与成人零基础课程。",
+  "sameAs": ["https://weibo.com/youshangwuzi", "https://www.douyin.com/youshangwuzi"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "西湖区文三路优尚舞姿艺术中心"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b3fd9;
+  --brand-dark:#3c2aa0;
+  --brand-light:#8f79ff;
+  --accent:#ff7a5c;
+  --ink:#1e1b34;
+  --ink-soft:#4a4665;
+  --line:#e6e3f3;
+  --bg:#f6f5fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,42,160,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(92%,var(--maxw));margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 12px 0;z-index:999;}
+.skip:focus{left:0;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  display:inline-block;
+}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#efecfd;color:var(--brand-dark);outline:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;
+  width:44px;height:44px;border-radius:12px;font-size:1.3rem;line-height:1;
+}
+@media (max-width:860px){
+  .burger{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.5rem 4% 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.7rem .8rem;font-size:1rem;}
+}
+
+/* hero */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(circle at 78% 12%,rgba(143,121,255,.35),transparent 55%),
+    linear-gradient(135deg,#2a1f6e 0%,#4b32b8 55%,#6d4ce0 100%);
+  color:#fff;overflow:hidden;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:4.5rem 0 5rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:800;}
+.hero p{color:#e7e2ff;font-size:1.05rem;max-width:36em;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.8rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;color:#f2eeff;
+}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:12px;
+  font-weight:700;border:0;font-size:1rem;transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,122,92,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 28px rgba(255,122,92,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42);margin-left:.6rem;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  border:4px solid rgba(255,255,255,.18);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .hero-figure{order:-1;}
+  .btn-ghost{margin-left:0;margin-top:.6rem;}
+}
+
+/* sections */
+section{padding:4rem 0;}
+.sec-head{max-width:720px;margin-bottom:2.2rem;}
+.sec-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;line-height:1.3;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--brand-light);box-shadow:0 16px 34px rgba(60,42,160,.16);}
+.card h3{margin:.2rem 0 .6rem;font-size:1.15rem;}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.card .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dark);
+  background:#efecfd;border-radius:8px;padding:.15rem .55rem;margin-bottom:.7rem;
+}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover;}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-weight:600;color:var(--ink-soft);font-size:.92rem;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;outline:none;
+}
+.search-input:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(143,121,255,.22);}
+.result-hint{font-size:.88rem;color:var(--ink-soft);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border-radius:var(--radius);}
+
+/* course cards */
+.course-card{display:flex;flex-direction:column;gap:.5rem;}
+.course-card .meta{font-size:.85rem;color:var(--brand-dark);font-weight:700;}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.35rem .7rem;font-size:.85rem;color:var(--ink-soft);font-weight:600;
+  transition:all .16s ease;
+}
+.mini:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.mini.on{background:#fff0ec;border-color:var(--accent);color:#c8432a;}
+.mini.liked{background:#efecfd;border-color:var(--brand);color:var(--brand-dark);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;text-align:center;}
+.stat{background:#fff;border-radius:var(--radius);padding:1.4rem 1rem;border:1px solid var(--line);}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.9rem;color:var(--ink-soft);}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem;}
+.timeline li{
+  background:#fff;border-left:4px solid var(--brand);border-radius:12px;
+  padding:1.1rem 1.3rem;box-shadow:var(--shadow);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s ease;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.comment-box textarea{
+  width:100%;min-height:84px;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem;font-family:inherit;font-size:.95rem;resize:vertical;outline:none;
+}
+.comment-box textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(143,121,255,.2);}
+.comment-row{display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;gap:1rem;flex-wrap:wrap;}
+.comment-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem;}
+.comment-list li{background:#faf9ff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.95rem;}
+.comment-list .who{font-weight:700;color:var(--brand-dark);font-size:.88rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.92rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(30,27,52,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;}
+.modal input,.modal select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  margin-bottom:.7rem;font-family:inherit;font-size:.95rem;outline:none;
+}
+.modal input:focus,.modal select:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(143,121,255,.2);}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.4rem;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;z-index:250;
+  opacity:0;pointer-events:none;transition:all .25s ease;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* footer */
+footer.site{
+  background:#1e1b34;color:#c9c5e3;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.foot-grid h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem;}
+.foot-grid a{color:#c9c5e3;}
+.foot-grid a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9a95bd;
+}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr;}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <div class="logo">优尚舞姿</div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品牌简介</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#campus">分校入口</a></li>
+        <li><a href="#news">舞姿资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">报名咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge" style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .8rem;border-radius:999px;font-size:.85rem;">优尚舞姿官网入口 · 官方报名通道</span>
+        <h1>优尚舞姿官网入口：找到适合你的舞姿与舞种</h1>
+        <p>欢迎来到优尚舞姿官方网站。这里是品牌官方入口，汇集课程体系、分校信息、师资介绍、学员舞姿展示与在线报名通道。无论你零基础起步，还是希望系统提升舞姿与舞台表现力，都能在优尚舞姿找到清晰的学习路径。</p>
+        <div class="badge-row">
+          <span class="badge">零基础友好</span>
+          <span class="badge">小班教学</span>
+          <span class="badge">舞姿形体专项</span>
+          <span class="badge">舞台展演机会</span>
+        </div>
+        <a class="btn btn-primary" href="#contact">立即咨询报名</a>
+        <a class="btn btn-ghost" href="#courses">查看课程体系</a>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="优尚舞姿学员在明亮排练厅进行舞蹈训练">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Us</span>
+        <h2>优尚舞姿，专注舞蹈教学与舞姿养成</h2>
+        <p>优尚舞姿成立于2013年，是一所以舞蹈教学为核心、兼顾舞姿形体训练与舞台实践的连锁品牌。多年教学积累让我们更清楚：学舞的关键不是模仿动作，而是建立稳定的身体控制与审美表达。我们把这一理念落实在每一节课的节奏、编排与纠正中。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>我们相信，舞姿是可以被系统训练的</h3>
+          <p>优尚舞姿把课程拆分为基础体态、节奏律动、舞种元素与作品编创四个阶段。学员先建立正确的站姿、重心与核心控制，再进入舞种风格学习，最后通过完整作品排练完成从"会做动作"到"敢上台表达"的跨越。教学过程中，老师会针对肩颈、腰背、膝盖等易错部位进行逐项纠正，并把训练要点整理成课后练习清单。</p>
+          <p>在优尚舞姿，课堂记录、阶段测评与家长沟通同样重要。我们为每位学员建立学习档案，记录出勤、动作掌握度与舞台表现变化，让进步看得见，也让家长明白孩子或自己在练什么、练到什么程度。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="优尚舞姿舞蹈教室内老师指导学员舞姿动作">
+      </div>
+      <div class="stats" style="margin-top:2.4rem;">
+        <div class="stat"><strong>13<span>年</span></strong><span>教学沉淀</span></div>
+        <div class="stat"><strong>26<span>家</span></strong><span>城市分校</span></div>
+        <div class="stat"><strong>40+</strong><span>在职专业教师</span></div>
+        <div class="stat"><strong>12000<span>+</span></strong><span>累计在读学员</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程体系 -->
+  <section id="courses" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Courses</span>
+        <h2>优尚舞姿课程体系</h2>
+        <p>按舞种与学习目标划分班型，从幼儿启蒙到成人提升均有对应方案。你可以用下方筛选与搜索快速找到适合的课程。</p>
+      </div>
+
+      <div class="filter-bar" id="courseFilterBar">
+        <button class="chip active" data-filter="all">全部课程</button>
+        <button class="chip" data-filter="少儿">少儿舞种</button>
+        <button class="chip" data-filter="成人">成人提升</button>
+        <button class="chip" data-filter="舞种">流行舞种</button>
+        <button class="chip" data-filter="形体">舞姿形体</button>
+        <input class="search-input" id="courseSearch" type="search" placeholder="搜索课程名称或舞种，如 爵士、芭蕾" aria-label="搜索课程">
+        <span class="result-hint" id="resultHint">共 8 门课程</span>
+      </div>
+
+      <div class="cards" id="courseGrid">
+        <article class="card course-card" data-tags="少儿 舞种" data-name="少儿中国舞启蒙班">
+          <span class="tag">少儿舞种</span>
+          <h3>少儿中国舞启蒙班</h3>
+          <p class="meta">适龄 5-8 岁 · 每周 2 次 · 90 分钟</p>
+          <p>以柔韧与体态为起点，配合韵律与简单组合，培养孩子舞蹈兴趣与基本舞姿规范，课程含阶段小作品展示。</p>
+          <div class="actions">
+            <button class="mini like" data-count="86">👍 喜欢 86</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="成人 形体" data-name="成人舞姿形体基础课">
+          <span class="tag">舞姿形体</span>
+          <h3>成人舞姿形体基础课</h3>
+          <p class="meta">18 岁以上 · 每周 2 次 · 75 分钟</p>
+          <p>针对久坐人群的肩颈、腰背与核心训练，结合音乐律动塑造舒展舞姿，改善含胸驼背与体态紧张问题。</p>
+          <div class="actions">
+            <button class="mini like" data-count="132">👍 喜欢 132</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="少儿 舞种 成人" data-name="爵士舞技巧提升班">
+          <span class="tag">流行舞种</span>
+          <h3>爵士舞技巧提升班</h3>
+          <p class="meta">12 岁以上 · 每周 2 次 · 90 分钟</p>
+          <p>从发力方式、节奏切分到重心转换逐层拆解，强调舞姿线条与乐感表达，适合有一定基础的学员进阶。</p>
+          <div class="actions">
+            <button class="mini like" data-count="97">👍 喜欢 97</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="少儿 舞种" data-name="少儿街舞 Breaking 入门">
+          <span class="tag">少儿舞种</span>
+          <h3>少儿街舞 Breaking 入门</h3>
+          <p class="meta">7-12 岁 · 每周 2 次 · 90 分钟</p>
+          <p>以基础脚步与地面动作为主，训练协调性、核心力量与舞台自信，循序渐进建立动作规范，降低运动损伤风险。</p>
+          <div class="actions">
+            <button class="mini like" data-count="74">👍 喜欢 74</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="成人 舞种" data-name="成人芭蕾基训班">
+          <span class="tag">成人提升</span>
+          <h3>成人芭蕾基训班</h3>
+          <p class="meta">18 岁以上 · 每周 2 次 · 80 分钟</p>
+          <p>从把杆到中间练习，训练身体线条、腿部力量与舞姿稳定性，适合希望提升气质与舞台基本功的成人学员。</p>
+          <div class="actions">
+            <button class="mini like" data-count="115">👍 喜欢 115</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="少儿 形体" data-name="少儿舞姿纠正专项课">
+          <span class="tag">舞姿形体</span>
+          <h3>少儿舞姿纠正专项课</h3>
+          <p class="meta">6-14 岁 · 每周 1 次 · 60 分钟</p>
+          <p>针对舞台展演前的动作细节进行专项纠正，解决节奏抢拍、手位松散、重心偏移等常见问题。</p>
+          <div class="actions">
+            <button class="mini like" data-count="63">👍 喜欢 63</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="成人 舞种" data-name="成人 K-Pop 作品课">
+          <span class="tag">成人提升</span>
+          <h3>成人 K-Pop 作品课</h3>
+          <p class="meta">16 岁以上 · 每周 2 次 · 90 分钟</p>
+          <p>以完整作品为载体，学习队形、表情与镜头表现，课程末进行小范围录制，帮助学员建立舞台表达信心。</p>
+          <div class="actions">
+            <button class="mini like" data-count="141">👍 喜欢 141</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course-card" data-tags="少儿 成人 舞种" data-name="民族民间舞风格班">
+          <span class="tag">流行舞种</span>
+          <h3>民族民间舞风格班</h3>
+          <p class="meta">10 岁以上 · 每周 2 次 · 85 分钟</p>
+          <p>学习不同地域民族舞的动作语汇与舞姿特征，理解音乐与身体的配合方式，提升整体表现力与审美判断。</p>
+          <div class="actions">
+            <button class="mini like" data-count="58">👍 喜欢 58</button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分校入口 -->
+  <section id="campus">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Campuses</span>
+        <h2>优尚舞姿分校入口</h2>
+        <p>优尚舞姿分校覆盖多座城市的核心商圈与社区，交通便利、教室配备地胶与全身镜。以下为主要城市分校信息，可在线复制地址或发起报名咨询。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">杭州</span>
+          <h3>优尚舞姿·文三中心</h3>
+          <p>西湖区文三路艺术中心三层，近地铁口，配备 4 间排练厅与学员休息区。开设少儿中国舞、爵士、舞姿形体等班型。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="杭州市西湖区文三路优尚舞姿艺术中心三层">复制地址</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">上海</span>
+          <h3>优尚舞姿·徐汇校区</h3>
+          <p>徐汇区漕溪北路教学点，主打成人芭蕾基训与 K-Pop 作品课，工作日晚间与周末均有排课。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="上海市徐汇区漕溪北路优尚舞姿徐汇校区">复制地址</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">成都</span>
+          <h3>优尚舞姿·锦江校区</h3>
+          <p>锦江区教学点，少儿街舞与民族民间舞为特色课程，教室面积宽敞，适合团体课与展演排练。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="成都市锦江区优尚舞姿锦江校区">复制地址</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">南京</span>
+          <h3>优尚舞姿·鼓楼校区</h3>
+          <p>鼓楼区教学点，主推舞姿纠正专项课与少儿启蒙班，开设学员成长档案与家长课堂。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="南京市鼓楼区优尚舞姿鼓楼校区">复制地址</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 舞姿资讯 -->
+  <section id="news" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2>优尚舞姿资讯与学员动态</h2>
+        <p>记录教学进展、展演活动与学员成长故事，帮助你了解优尚舞姿的日常节奏。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">2026 年 11 月</span>
+          <h3>秋季学员舞姿展演顺利举行</h3>
+          <p>本次展演共有 18 个班级参与，涵盖中国舞组合、爵士作品与 Breaking 基础展示。学员在舞台上完成从训练到表达的转换，家长现场观摩并参与课后交流。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026 年 10 月</span>
+          <h3>舞姿纠正专项课升级</h3>
+          <p>教研组重新梳理了手位、重心与节奏三项常见问题，把纠正要点拆解为可在日常练习中复用的检查清单，并同步给各分校授课教师。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026 年 9 月</span>
+          <h3>成人零基础班持续开班</h3>
+          <p>针对工作日晚间时段，新增成人舞姿形体与爵士入门班，采用小班教学，方便在职学员稳定坚持训练节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026 年 8 月</span>
+          <h3>教师团队完成年度教研培训</h3>
+          <p>教研培训围绕课堂安全、动作纠正与少儿沟通技巧展开，进一步统一各分校的教学标准与评价方式。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem;">
+        <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=900&q=80" alt="优尚舞姿学员在舞台展演中展示中国舞舞姿">
+        <div>
+          <h3>加入优尚舞姿，让训练有节奏、有反馈</h3>
+          <p>我们把课堂变成可被回看的过程：每节课前有明确目标，课中有逐项纠正，课后有练习建议。学员可以在优尚舞姿官网入口查看课程介绍与分校信息，再通过报名咨询确认班型与时段。对于初次接触舞蹈的朋友，我们建议先从舞姿形体或零基础入门班开始，用较短周期建立身体感受，再选择更具体的舞种方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于优尚舞姿官网入口的常见问题</h2>
+        <p>点击问题可展开查看回答，内容涵盖报名、班型选择与课程安排。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">优尚舞姿官网入口在哪里可以报名？<span class="plus">＋</span></button>
+        <div class="faq-a">本页即为优尚舞姿官方入口，可通过"报名咨询"按钮打开报名表单，填写城市、课程意向与联系方式，我们会在工作时间内回电确认班型与上课时段。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">零基础学员适合从哪门课程开始？<span class="plus">＋</span></button>
+        <div class="faq-a">成人零基础建议从"成人舞姿形体基础课"开始，先建立体态与核心控制；少儿建议从对应年龄段的启蒙班入手，再根据兴趣选择中国舞或街舞方向。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">优尚舞姿分校的课程时间如何安排？<span class="plus">＋</span></button>
+        <div class="faq-a">各分校在工作日晚间与周末白天均设有班次，具体时段以校区排课为准。报名时可说明可上课时间，我们会优先匹配相符的班级。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">课程是否包含舞台展演或录制机会？<span class="plus">＋</span></button>
+        <div class="faq-a">部分进阶与作品类课程会安排阶段展示或小范围录制，帮助学员检验学习成果；具体安排由任课教师与校区共同确认。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">上课需要自备哪些物品？<span class="plus">＋</span></button>
+        <div class="faq-a">一般建议穿着便于活动的练功服与舞蹈鞋，携带水杯与毛巾即可。少儿班请提前与校区确认是否需要统一服装。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="talk" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Feedback</span>
+        <h2>学员与家长留言</h2>
+        <p>留下你对优尚舞姿课程、教师或分校的体验感受，我们会认真阅读并纳入教研改进。</p>
+      </div>
+      <div class="comment-box">
+        <textarea id="commentInput" placeholder="说说你在优尚舞姿的学习体验或建议……"></textarea>
+        <div class="comment-row">
+          <span class="result-hint" id="commentHint">最多 200 字</span>
+          <button class="btn btn-primary" id="commentSubmit" style="padding:.6rem 1.4rem;font-size:.95rem;">发布留言</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><span class="who">林女士 · 杭州文三中心</span><br>孩子上中国舞启蒙班半年，舞姿明显更舒展，老师课后会发练习要点，家长也清楚怎么陪练。</li>
+          <li><span class="who">陈同学 · 上海徐汇校区</span><br>成人芭蕾基训对体态帮助很大，课堂节奏不赶，每个动作都会有纠正，挺适合坚持。</li>
+          <li><span class="who">赵先生 · 成都锦江校区</span><br>给女儿报了街舞入门，孩子每周都很期待上课，动作规范方面抓得比较细。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报名咨询 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>报名咨询与联系方式</h2>
+        <p>填写下方信息或直接拨打咨询电话，我们会根据你的城市与学习目标推荐合适班型。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">在线报名</span>
+          <h3>快速预约体验课</h3>
+          <p>说明意向舞种、可上课时段与所在城市，我们会在 24 小时内联系确认体验课安排。</p>
+          <div class="actions">
+            <button class="btn btn-primary" id="openEnroll" style="padding:.55rem 1.2rem;font-size:.92rem;">打开报名表单</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">咨询电话</span>
+          <h3>400-820-1314</h3>
+          <p>工作日 9:00-20:00，周末 9:00-18:00 均有人工接听，可咨询班型、价格与排课信息。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="400-820-1314">复制电话号码</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">邮箱</span>
+          <h3>serve@youshangwuzi.com</h3>
+          <p>商务合作、团体课咨询与媒体采访请发送邮件，注明来意与联系方式。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="serve@youshangwuzi.com">复制邮箱</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">分享</span>
+          <h3>把优尚舞姿官网入口分享给朋友</h3>
+          <p>点击复制本站链接，或通过系统分享功能发送给同伴，一起开始舞蹈训练计划。</p>
+          <div class="actions">
+            <button class="mini copy" data-copy="https://www.youshangwuzi.com/">复制链接</button>
+            <button class="mini" id="shareBtn">分享提示</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>优尚舞姿官网入口</h4>
+      <p style="margin:0;font-size:.92rem;">优尚舞姿专注舞蹈培训与舞姿形体训练，提供少儿中国舞、街舞、爵士、芭蕾基训与成人零基础课程，帮助学员建立稳定的舞姿表达与舞台自信。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#campus">分校入口</a></li>
+        <li><a href="#news">舞姿资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <ul>
+        <li>咨询电话：400-820-1314</li>
+        <li>邮箱：serve@youshangwuzi.com</li>
+        <li>地址：杭州市西湖区文三路优尚舞姿艺术中心</li>
+        <li><a href="#contact">在线报名咨询</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 优尚舞姿 版权所有</span>
+    <span>优尚舞姿舞蹈培训 · 优尚舞姿分校 · 舞姿形体训练</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="enrollMask" role="dialog" aria-modal="true" aria-labelledby="enrollTitle">
+  <div class="modal">
+    <h3 id="enrollTitle">报名咨询</h3>
+    <input type="text" id="enrollName" placeholder="您的称呼" aria-label="您的称呼">
+    <input type="tel" id="enrollPhone" placeholder="联系电话" aria-label="联系电话">
+    <select id="enrollCity" aria-label="所在城市">
+      <option>杭州</option>
+      <option>上海</option>
+      <option>成都</option>
+      <option>南京</option>
+      <option>其他城市</option>
+    </select>
+    <select id="enrollCourse" aria-label="意向课程">
+      <option>少儿中国舞启蒙班</option>
+      <option>成人舞姿形体基础课</option>
+      <option>爵士舞技巧提升班</option>
+      <option>少儿街舞 Breaking</option>
+      <option>成人芭蕾基训班</option>
+      <option>成人 K-Pop 作品课</option>
+    </select>
+    <div class="modal-actions">
+      <button class="mini" id="enrollCancel">取消</button>
+      <button class="btn btn-primary" id="enrollSend" style="padding:.5rem 1.2rem;font-size:.92rem;">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy');
+      function done(){showToast('已复制：'+text);}
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done,function(){fallback(text);});
+      }else{fallback(text);}
+      function fallback(t){
+        var ta=document.createElement('textarea');
+        ta.value=t;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'优尚舞姿官网入口',url:'https://www.youshangwuzi.com/'}).catch(function(){});
+    }else{
+      showToast('请复制本页链接分享给朋友');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');n--;
+        btn.textContent='👍 喜欢 '+n;
+      }else{
+        btn.classList.add('liked');n++;
+        btn.textContent='👍 已喜欢 '+n;
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');btn.textContent='☆ 收藏';
+      }else{
+        btn.classList.add('on');btn.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 课程筛选 + 搜索 */
+  var chips=document.querySelectorAll('#courseFilterBar .chip');
+  var search=document.getElementById('courseSearch');
+  var grid=document.getElementById('courseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.course-card'));
+  var hint=document.getElementById('resultHint');
+  var current='all';
+
+  function render(){
+    var kw=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var name=(c.getAttribute('data-name')||'')+' '+c.textContent;
+      var okTag=(current==='all')||tags.indexOf(current)>-1;
+      var okKw=(kw==='')||name.toLowerCase().indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var old=grid.querySelector('.empty');
+    if(old)old.remove();
+    if(visible===0){
+      var d=document.createElement('div');
+      d.className='empty';
+      d.textContent='没有找到匹配的课程，试试搜索"爵士""芭蕾"或切换分类。';
+      grid.appendChild(d);
+    }
+    hint.textContent='共 '+visible+' 门课程';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      current=ch.getAttribute('data-filter');
+      render();
+    });
+  });
+  search.addEventListener('input',render);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){item.classList.toggle('open');});
+  });
+
+  /* 留言 */
+  var input=document.getElementById('commentInput');
+  var list=document.getElementById('commentList');
+  var hintC=document.getElementById('commentHint');
+  input.addEventListener('input',function(){
+    hintC.textContent=input.value.length+' / 200 字';
+    if(input.value.length>200){input.value=input.value.slice(0,200);hintC.textContent='200 / 200 字';}
+  });
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var v=input.value.trim();
+    if(!v){showToast('请先填写留言内容');return;}
+    var li=document.createElement('li');
+    var who=document.createElement('span');
+    who.className='who';who.textContent='新留言 · 刚刚';
+    li.appendChild(who);
+    li.appendChild(document.createElement('br'));
+    li.appendChild(document.createTextNode(v));
+    list.insertBefore(li,list.firstChild);
+    input.value='';hintC.textContent='最多 200 字';
+    showToast('留言已发布，感谢反馈');
+  });
+
+  /* 报名弹窗 */
+  var mask=document.getElementById('enrollMask');
+  document.getElementById('openEnroll').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('enrollName').focus();
+  });
+  document.getElementById('enrollCancel').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)mask.classList.remove('show');
+  });
+  document.getElementById('enrollSend').addEventListener('click',function(){
+    var name=document.getElementById('enrollName').value.trim();
+    var phone=document.getElementById('enrollPhone').value.trim();
+    if(!name||!phone){showToast('请填写称呼与联系电话');return;}
+    mask.classList.remove('show');
+    showToast('报名信息已提交，我们会尽快联系您');
+    document.getElementById('enrollName').value='';
+    document.getElementById('enrollPhone').value='';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.createElement('button');
+  toTop.className='to-top';
+  toTop.setAttribute('aria-label','回到顶部');
+  toTop.textContent='↑';
+  document.body.appendChild(toTop);
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+})();
+</script>
+</body>
+</html>
